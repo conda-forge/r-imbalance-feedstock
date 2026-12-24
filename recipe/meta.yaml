@@ -3,7 +3,7 @@
 
 package:
   name: r-imbalance
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   fn: imbalance_{{ version }}.tar.gz
@@ -13,7 +13,7 @@ source:
   sha256: 3a44ee386faac9a08d09f9e8df48689aa9d635e1e35aefb40a0b0584fab8c791
 
 build:
-  number: 5
+  number: 6
   rpaths:
     - lib/R/lib/
     - lib/
